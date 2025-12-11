@@ -61,7 +61,7 @@ def processAttendance(datas):
         elif k3 == '下午':
             df = df.drop(group[:-1].index)
         
-    print(df)
+    print(df['日期', '姓名', '上午/下午', '打卡时间', '状态'])
     
     
 if __name__ == '__main__':
