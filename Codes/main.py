@@ -65,6 +65,11 @@ def processAttendance(datas):
     
     writer = pd.ExcelWriter('attendance.xlsx')
     df.to_excel(writer, '考勤', index=False)
+    sheet = writer.book.get_worksheet_by_name('考勤')
+    sheet.insert_image('H2', 
+                       filename='res_pic_dir\scene_20211027_10_27_11_33_48_2107.jpg')
+    writer.save()
+    writer.close()
     
     
 if __name__ == '__main__':
