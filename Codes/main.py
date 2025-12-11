@@ -64,6 +64,8 @@ def processAttendance(datas):
     print(df['日期', '姓名', '上午/下午', '打卡时间', '状态'])
     
     df.to_excel('attendance.xlsx', '考勤', index=False)
+    writer = pd.ExcelWriter('attendance.xlsx')
+    df.to_excel(writer, '考勤', index=False)
     
     
 if __name__ == '__main__':
