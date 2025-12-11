@@ -69,7 +69,7 @@ if __name__ == '__main__':
     url = "http://192.168.8.250:8000/api/alarm"
     paramas = {
         "pageIndex":1,
-        "pageSize":10
+        "pageSize":100
     }
     
     rows = getAttendance(url=url, params=paramas)
