@@ -60,9 +60,9 @@ def processAttendance(datas):
         print('value:', group)
         print('筛选:')
         if k3 == '上午':
-            print( group.iloc[:1])
+            df = df.drop(group[1:].index)
         elif k3 == '下午':
-            print( group.iloc[-1:])
+            df = df.drop(group[:-1].index)
         
 
 if __name__ == '__main__':
