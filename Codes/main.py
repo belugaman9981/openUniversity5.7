@@ -63,6 +63,8 @@ def processAttendance(datas):
         
     print(df['日期', '姓名', '上午/下午', '打卡时间', '状态'])
     
+    df.to_excel('attendance.xlsx', '考勤', index=False)
+    
     
 if __name__ == '__main__':
     url = "http://192.168.8.250:8000/api/alarm"
