@@ -56,15 +56,14 @@ def processAttendance(datas):
     gdf = df.groupby(['日期', '姓名', '上午/下午'])
     
     for (k1, k2, k3), group in gdf:
-        print('key:', k1, k2, k3)
-        print('value:', group)
-        print('筛选:')
         if k3 == '上午':
             df = df.drop(group[1:].index)
         elif k3 == '下午':
             df = df.drop(group[:-1].index)
         
-
+    print(df)
+    
+    
 if __name__ == '__main__':
     url = "http://192.168.8.250:8000/api/alarm"
     paramas = {
